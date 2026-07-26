@@ -18,13 +18,12 @@ Through Break Through Tech, team projects, and open-source work, I've gained exp
 
 ## Currently working on
 
-- Building and evaluating environmental forecasting systems with satellite, buoy, and coastal monitoring data
 - Deepening my skills in model calibration, evaluation, and production ML pipelines
 - Contributing to open-source backend and cloud-storage infrastructure
 
 ## Featured projects
 
-### [Harmful Algal Bloom Predictor](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor) · Break Through Tech AI project
+### [Harmful Algal Bloom Predictor](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor)
 
 An end-to-end system for forecasting harmful algal bloom risk along the California coast.
 
