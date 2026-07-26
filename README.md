@@ -100,7 +100,7 @@ Away from my keyboard, I enjoy tennis and strength training. Both keep me patien
 ## GitHub activity
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=jjingi&show_icons=true&hide_border=true&rank_icon=github" alt="Jingi's GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jjingi&theme=github" alt="Jingi's GitHub profile summary" />
 </p>
 
 ## Contact
