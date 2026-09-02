@@ -51,6 +51,15 @@ A multi-agent travel planner that coordinates flight, hotel, activity, and revie
 - **Stack:** Python, LangGraph, OpenAI API, React, Docker
 - [Watch the demo](https://www.youtube.com/watch?v=T0EkJ9J_IQU&t=86s)
 
+### [Pukka — Sneaker Authentication System](https://github.com/tgloyer/Pukka)
+
+A hardware-software prototype that helps identify counterfeit sneakers using camera, spectral, weight, and shape signals.
+
+- Engineered a two-Raspberry-Pi pipeline that combined camera, spectral, and load-cell data and returned an authentication result to an iOS app
+- Helped earn **2nd place at the Art of Product Engineering Demo Day** after measuring **12.3% weight** and **5.2% spectral differences**
+- **Stack:** Python, FastAPI, Raspberry Pi, SwiftUI, WebSockets
+- [Watch the demo](https://youtu.be/BXEAEpVvVXY)
+
 ## Tech stack
 
 **Languages**
