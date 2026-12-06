@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="172" viewBox="0 0 860 172" role="img" aria-labelledby="title desc">
+  <title id="title">From pixels to presence</title>
+  <desc id="desc">An illustrative eight-by-eight grid of thermal pixels. Warmer cells form a silhouette. A line carries its signal to an indicator.</desc>
+  <rect width="860" height="172" rx="14" fill="#14262c"/>
+  <path d="M29 31v-8h8M823 149h8v-8" stroke="#739790" stroke-width="2" fill="none"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <text x="48" y="49" fill="#a6cea2" font-size="15" letter-spacing="2">FIELD NOTES / 01</text>
+    <text x="46" y="103" fill="#f5f3e6" font-family="system-ui, sans-serif" font-size="48" font-weight="680">Pixels to presence</text>
+    <text x="48" y="138" fill="#bdd1cb" font-size="17">8 × 8 sensor  /  inference on an ESP32</text>
+  </g>
+  <g>
+    <rect x="624" y="22" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="640" y="22" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="656" y="22" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="672" y="22" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="688" y="22" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="704" y="22" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="720" y="22" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="736" y="22" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="624" y="38" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="640" y="38" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="656" y="38" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="672" y="38" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="688" y="38" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="704" y="38" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="720" y="38" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="736" y="38" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="624" y="54" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="640" y="54" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="656" y="54" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="672" y="54" width="13" height="13" rx="2" fill="#588677"/>
+    <rect x="688" y="54" width="13" height="13" rx="2" fill="#a6cea2"/>
+    <rect x="704" y="54" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="720" y="54" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="736" y="54" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="624" y="70" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="640" y="70" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="656" y="70" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="672" y="70" width="13" height="13" rx="2" fill="#a6cea2"/>
+    <rect x="688" y="70" width="13" height="13" rx="2" fill="#ffe29a"/>
+    <rect x="704" y="70" width="13" height="13" rx="2" fill="#588677"/>
+    <rect x="720" y="70" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="736" y="70" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="624" y="86" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="640" y="86" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="656" y="86" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="672" y="86" width="13" height="13" rx="2" fill="#588677"/>
+    <rect x="688" y="86" width="13" height="13" rx="2" fill="#ffe29a"/>
+    <rect x="704" y="86" width="13" height="13" rx="2" fill="#588677"/>
+    <rect x="720" y="86" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="736" y="86" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="624" y="102" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="640" y="102" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="656" y="102" width="13" height="13" rx="2" fill="#588677"/>
+    <rect x="672" y="102" width="13" height="13" rx="2" fill="#a6cea2"/>
+    <rect x="688" y="102" width="13" height="13" rx="2" fill="#ffe29a"/>
+    <rect x="704" y="102" width="13" height="13" rx="2" fill="#a6cea2"/>
+    <rect x="720" y="102" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="736" y="102" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="624" y="118" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="640" y="118" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="656" y="118" width="13" height="13" rx="2" fill="#588677"/>
+    <rect x="672" y="118" width="13" height="13" rx="2" fill="#a6cea2"/>
+    <rect x="688" y="118" width="13" height="13" rx="2" fill="#a6cea2"/>
+    <rect x="704" y="118" width="13" height="13" rx="2" fill="#588677"/>
+    <rect x="720" y="118" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="736" y="118" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="624" y="134" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="640" y="134" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="656" y="134" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="672" y="134" width="13" height="13" rx="2" fill="#588677"/>
+    <rect x="688" y="134" width="13" height="13" rx="2" fill="#588677"/>
+    <rect x="704" y="134" width="13" height="13" rx="2" fill="#345553"/>
+    <rect x="720" y="134" width="13" height="13" rx="2" fill="#263b42"/>
+    <rect x="736" y="134" width="13" height="13" rx="2" fill="#263b42"/>
+  </g>
+  <path d="M754 85h16l7-10 10 20 7-10h12" stroke="#a6cea2" fill="none" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="811" cy="85" r="5" fill="#ffe29a"/>
+</svg>

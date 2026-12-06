@@ -1,119 +1,37 @@
-<h1 align="center">Hi, I'm Jingi Min 👋</h1>
+# Jingi Min
 
-<p align="center">
-  Computer Science @ UC San Diego · Break Through Tech AI/ML Fellow
-</p>
+![An illustrated 8×8 thermal grid resolving into an occupancy signal.](./assets/thermal-signal.svg)
 
-<p align="center">
-  <a href="https://jingimin.dev">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/jingimin">LinkedIn</a> ·
-  <a href="mailto:j6min@ucsd.edu">Email</a>
-</p>
+I study computer science at UC San Diego and build backend systems and applied ML tools. I like the part where the model meets the real world: deciding when two groceries are actually comparable, or getting a room sensor to work without a camera.
 
-## About me
+[Portfolio](https://jingimin.dev) · [LinkedIn](https://www.linkedin.com/in/jingimin) · [Email](mailto:j6min@ucsd.edu)
 
-I'm a computer science student at UC San Diego who enjoys building dependable software around machine learning and real-world data. I'm pursuing **machine learning engineering internships**, especially opportunities where I can evaluate models, build reliable data pipelines, and turn predictions into useful products.
+## Things I've built
 
-Through Break Through Tech, team projects, and open-source work, I've gained experience carrying ideas from data preparation and experimentation through backend integration and interactive interfaces.
+**[Thermal Presence](https://github.com/jjingi/thermal-presence-detector) · Can a room tell you it’s occupied without filming anyone?**  
+I trained a model on readings from an 8×8 thermal sensor and shrank it to **6.5 KB** so it could run on an ESP32. The device sends its prediction over MQTT to a live dashboard. [Watch the demo ↗](https://www.youtube.com/shorts/rcsbw_iNzZQ)
 
-## Currently working on
+**[BetterBasket](https://github.com/jjingi/grocery_matching) · Is the cheaper grocery actually the same product?**  
+A six-pack and a single bottle can have the same total volume. I built separate rules for exact matches and store-brand substitutes, then wrote **88 tests** for cases like that. For substitutes, TF-IDF narrows the search before an LLM reviews the shortlist.
 
-- Deepening my skills in model calibration, evaluation, and production ML pipelines
-- Contributing to open-source backend and cloud-storage infrastructure
+**[Harmful Algal Bloom Predictor](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor) · Which stretches of the California coast are at risk?**  
+I built a weekly pipeline that brings water samples, satellite temperatures, and buoy readings together. I trained a Random Forest on older observations and evaluated it on newer ones. [Explore the live map ↗](https://harmful-algal-bloom-predictor.vercel.app/)
 
-## Featured projects
+**[Portabase](https://github.com/Portabase/portabase/pull/328) · When is a backup actually ready?**  
+I added Azure Blob Storage to this open-source backup tool. Azure can accept a copy before the data finishes moving, so the integration checks that the copy finished before reporting success. [Read the merged PR ↗](https://github.com/Portabase/portabase/pull/328)
 
-### [Harmful Algal Bloom Predictor](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor)
+## Research, work & mentoring
 
-An end-to-end system for forecasting harmful algal bloom risk along the California coast.
+- **UC San Diego · Undergraduate Research Assistant.** I turned interior design magazine content into **4,964 searchable skill cards** for InteriorAgent. On a related project, I taught a computer-use agent six DaVinci Resolve workflows, including what an editor checks beyond which buttons to press.
+- **HOA Simplified · Software Engineering Intern.** I build tools for property managers. One change cut estimated Gmail API quota use per contact profile by **83%**: the CRM loads previews first and only fetches a full email when someone opens it.
+- **ACM at UC San Diego · AI Project Mentor.** I mentored seven students building a handwritten-math-to-LaTeX tool. When the model mixed up similar symbols, we tested taller input images; whole-expression accuracy rose from **58.55% to 64.34%** in that comparison.
+- **Break Through Tech · AI/ML Fellow.** I worked with WebMD to predict pharmaceutical ad spending before a campaign launches, using only information the team would have at planning time.
 
-- Processed **50,670 NOAA satellite observations** and engineered rolling, anomaly, and lagged environmental features
-- Trained and calibrated a Random Forest model on 3,078 weekly records, reaching approximately **0.86 ROC-AUC**
-- Built an automated weekly data pipeline and a Supabase-backed interactive risk dashboard
-- **Stack:** Python, scikit-learn, XGBoost, Pandas, Supabase, GitHub Actions
-- [Live dashboard](https://harmful-algal-bloom-predictor.vercel.app/)
+## Two team projects worth a look
 
-### [Thermal Presence Detector](https://github.com/jjingi/thermal-presence-detector)
+- **[TravelAGNTCY](https://github.com/AdityaJadhav17/Travel-Agntcy)** — I worked on the agents that coordinate flight, hotel, and activity searches. We won the [SanD Hacks AGNTCY track](https://devpost.com/software/travel-agyntc). [Watch the demo ↗](https://www.youtube.com/watch?v=T0EkJ9J_IQU&t=86s)
+- **[Pukka](https://github.com/tgloyer/Pukka)** — My interest in sneakers turned into a two-Raspberry-Pi prototype. I connected the camera, spectral, and weight measurements so an iOS app could request one combined reading. Our team placed second at UCSD’s Art of Product Engineering Demo Day. [Watch the demo ↗](https://youtu.be/BXEAEpVvVXY)
 
-A privacy-preserving occupancy system that performs inference from an 8×8 thermal sensor instead of a camera.
+**Tools I reach for:** Python, TypeScript, C++, SQL · FastAPI, PostgreSQL, Docker · PyTorch, scikit-learn, TensorFlow Lite Micro
 
-- Quantized a TensorFlow Lite Micro model to **6.5 KB** and deployed it to an ESP32 with **90.2% accuracy**
-- Built the MQTT, FastAPI, MySQL, OAuth, and WebSocket pipeline behind a live monitoring interface
-- **Stack:** C++, Python, TensorFlow Lite Micro, FastAPI, Docker
-- [Watch the demo](https://www.youtube.com/shorts/rcsbw_iNzZQ)
-
-### [TravelAGNTCY](https://github.com/jjingi/Travel-Agntcy)
-
-A multi-agent travel planner that coordinates flight, hotel, activity, and review workflows.
-
-- Passed **20/20 live benchmark prompts** and generated ranked itineraries in 15.5 seconds on average
-- Won the **SanD Hacks AGNTCY Track**
-- **Stack:** Python, LangGraph, OpenAI API, React, Docker
-- [Watch the demo](https://www.youtube.com/watch?v=T0EkJ9J_IQU&t=86s)
-
-### [Pukka — Sneaker Authentication System](https://github.com/tgloyer/Pukka)
-
-A hardware-software prototype that helps identify counterfeit sneakers using camera, spectral, weight, and shape signals.
-
-- Engineered a two-Raspberry-Pi pipeline that combined camera, spectral, and load-cell data and returned an authentication result to an iOS app
-- Helped earn **2nd place at the Art of Product Engineering Demo Day** after measuring **12.3% weight** and **5.2% spectral differences**
-- **Stack:** Python, FastAPI, Raspberry Pi, SwiftUI, WebSockets
-- [Watch the demo](https://youtu.be/BXEAEpVvVXY)
-
-## Tech stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-
-**Machine learning and data**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-
-**Web, backend, and infrastructure**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-## Open-source contribution
-
-I contributed a complete **Azure Blob Storage provider** to [Portabase](https://github.com/Portabase/portabase), covering upload, download, delete, copy, connection testing, validation, React setup, provider registration, and a database migration.
-
-- [View merged pull request #328](https://github.com/Portabase/portabase/pull/328)
-
-## Recognition
-
-- Break Through Tech AI/ML Fellow — selected from 4,000+ applicants
-- SanD Hacks AGNTCY Track Winner
-- ECE140B Demo Day — 2nd Place
-- BASTA Code2Career Fellow
-
-## Beyond code
-
-Away from my keyboard, I enjoy tennis and strength training. Both keep me patient with repetition and focused on steady improvement—the same mindset I bring to engineering.
-
-## GitHub activity
-
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jjingi&theme=github" alt="Jingi's GitHub profile summary" />
-</p>
-
-## Contact
-
-- **Email:** [j6min@ucsd.edu](mailto:j6min@ucsd.edu)
-- **LinkedIn:** [linkedin.com/in/jingimin](https://www.linkedin.com/in/jingimin)
-- **Portfolio:** [jingimin.dev](https://jingimin.dev)
+Away from the keyboard, I’m usually playing tennis, lifting, or looking at sneakers.
