@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-labelledby="title description">
+  <title id="title">Jingi Min</title>
+  <desc id="description">Software engineering and applied ML.</desc>
+  <rect width="840" height="176" fill="#101723"/>
+  <path d="M740 0h100v176H672z" fill="#2943cc"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="30" y="96" font-size="78" font-weight="700" letter-spacing="-3" fill="#faf8f3">Jingi Min</text>
+    <text x="34" y="139" font-size="28" fill="#d3dbe7">Software engineering &amp; applied ML</text>
+  </g>
+</svg>
