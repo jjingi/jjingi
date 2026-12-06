@@ -1,37 +1,77 @@
-# Jingi Min
+# Hey, I’m Jingi 👋
 
-![Jingi Min · Software Engineer · Backend systems, automation, and applied ML.](./assets/jingi-min.svg)
+I’m a computer science student at **UC San Diego**. I build backend systems and applied ML tools. My interest in fashion once led me to wire up two Raspberry Pis to compare sneakers; these days I’m teaching agents what to look for when editing video.
 
-I study computer science at UC San Diego and build backend systems and applied ML tools. I like the part where the model meets the real world: deciding when two groceries are actually comparable, or getting a room sensor to work without a camera.
+[Portfolio ↗](https://jingimin.dev) · [LinkedIn](https://www.linkedin.com/in/jingimin) · [Say hello](mailto:j6min@ucsd.edu)
 
-[Portfolio](https://jingimin.dev) · [LinkedIn](https://www.linkedin.com/in/jingimin) · [Email](mailto:j6min@ucsd.edu)
+## On my workbench
 
-## Things I've built
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[Thermal Presence](https://github.com/jjingi/thermal-presence-detector) · Can a room tell you it’s occupied without filming anyone?**  
-I trained a model on readings from an 8×8 thermal sensor and shrank it to **6.5 KB** so it could run on an ESP32. The device sends its prediction over MQTT to a live dashboard. [Watch the demo ↗](https://www.youtube.com/shorts/rcsbw_iNzZQ)
+<img src="./assets/icons/basket.svg" width="40" height="40" alt="">
 
-**[BetterBasket](https://github.com/jjingi/grocery_matching) · Is the cheaper grocery actually the same product?**  
-A six-pack and a single bottle can have the same total volume. I built separate rules for exact matches and store-brand substitutes, then wrote **88 tests** for cases like that. For substitutes, TF-IDF narrows the search before an LLM reviews the shortlist.
+**[BetterBasket](https://github.com/jjingi/grocery_matching)**
 
-**[Harmful Algal Bloom Predictor](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor) · Which stretches of the California coast are at risk?**  
-I built a weekly pipeline that brings water samples, satellite temperatures, and buoy readings together. I trained a Random Forest on older observations and evaluated it on newer ones. [Explore the live map ↗](https://harmful-algal-bloom-predictor.vercel.app/)
+Two packs can weigh the same and still be different products. I built a grocery matcher that checks pack size before comparing prices across stores.
 
-**[Portabase](https://github.com/Portabase/portabase/pull/328) · When is a backup actually ready?**  
-I added Azure Blob Storage to this open-source backup tool. Azure can accept a copy before the data finishes moving, so the integration checks that the copy finished before reporting success. [Read the merged PR ↗](https://github.com/Portabase/portabase/pull/328)
+[Matching code](https://github.com/jjingi/grocery_matching)
 
-## Research, work & mentoring
+</td>
+<td width="50%" valign="top">
 
-- **UC San Diego · Undergraduate Research Assistant.** I turned interior design magazine content into **4,964 searchable skill cards** for InteriorAgent. On a related project, I taught a computer-use agent six DaVinci Resolve workflows, including what an editor checks beyond which buttons to press.
-- **HOA Simplified · Software Engineering Intern.** I build tools for property managers. One change cut estimated Gmail API quota use per contact profile by **83%**: the CRM loads previews first and only fetches a full email when someone opens it.
-- **ACM at UC San Diego · AI Project Mentor.** I mentored seven students building a handwritten-math-to-LaTeX tool. When the model mixed up similar symbols, we tested taller input images; whole-expression accuracy rose from **58.55% to 64.34%** in that comparison.
-- **Break Through Tech · AI/ML Fellow.** I worked with WebMD to predict pharmaceutical ad spending before a campaign launches, using only information the team would have at planning time.
+<img src="./assets/icons/backup.svg" width="40" height="40" alt="">
 
-## Two team projects worth a look
+**[Portabase](https://github.com/Portabase/portabase/pull/328)**
 
-- **[TravelAGNTCY](https://github.com/AdityaJadhav17/Travel-Agntcy)** — I worked on the agents that coordinate flight, hotel, and activity searches. We won the [SanD Hacks AGNTCY track](https://devpost.com/software/travel-agyntc). [Watch the demo ↗](https://www.youtube.com/watch?v=T0EkJ9J_IQU&t=86s)
-- **[Pukka](https://github.com/tgloyer/Pukka)** — My interest in sneakers turned into a two-Raspberry-Pi prototype. I connected the camera, spectral, and weight measurements so an iOS app could request one combined reading. Our team placed second at UCSD’s Art of Product Engineering Demo Day. [Watch the demo ↗](https://youtu.be/BXEAEpVvVXY)
+I added Azure Blob Storage to an open-source backup tool. An accepted copy isn’t a finished copy, so the provider waits before marking a backup ready.
 
-**Tools I reach for:** Python, TypeScript, C++, SQL · FastAPI, PostgreSQL, Docker · PyTorch, scikit-learn, TensorFlow Lite Micro
+[Merged PR #328](https://github.com/Portabase/portabase/pull/328)
 
-Away from the keyboard, I’m usually playing tennis, lifting, or looking at sneakers.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./assets/icons/thermal.svg" width="40" height="40" alt="">
+
+**[Thermal Presence](https://github.com/jjingi/thermal-presence-detector)**
+
+Can you tell if a room is occupied without filming it? My ESP32 runs a 6.5 KB model on readings from an 8×8 thermal sensor.
+
+[Demo](https://www.youtube.com/shorts/rcsbw_iNzZQ) · [Code](https://github.com/jjingi/thermal-presence-detector)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/icons/coast.svg" width="40" height="40" alt="">
+
+**[California Bloom Predictor](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor)**
+
+I built the weekly pipeline that combines water samples, buoy readings, and satellite temperatures to estimate harmful algal bloom risk along the coast.
+
+[Live map](https://harmful-algal-bloom-predictor.vercel.app/) · [Code](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor)
+
+</td>
+</tr>
+</table>
+
+## Beyond the repos
+
+- **Building tools at HOA Simplified.** A contact profile used to load every email in full. I switched it to previews and fetched the full message on click, cutting estimated Gmail API quota use per view by **83%**.
+- **Research at UC San Diego.** I built a Python pipeline that turned interior design magazine content into **4,964 searchable skill cards** for InteriorAgent. In a separate project, I taught six DaVinci Resolve workflows by demonstrating the edits and explaining how to tell whether they worked.
+- **Mentoring at ACM.** I guided seven students building a handwritten-math-to-LaTeX tool. When the model confused similar symbols, we tried taller input images. Exact-match accuracy went from **58.55% to 64.34%** in that test.
+- **Break Through Tech AI/ML Fellow.** I worked with WebMD to forecast pharmaceutical ad spending using only what a team knows *before* a campaign launches.
+
+<details>
+<summary><strong>🏆 Two team builds, two demos</strong></summary>
+
+- **[TravelAGNTCY](https://github.com/AdityaJadhav17/Travel-Agntcy)** — I worked on agents that handle flight, hotel, and activity requests separately or together. We won the [SanD Hacks AGNTCY track](https://devpost.com/software/travel-agyntc). [Watch the demo ↗](https://www.youtube.com/watch?v=T0EkJ9J_IQU&t=86s)
+- **[Pukka](https://github.com/tgloyer/Pukka)** — I connected camera, spectral, and weight readings across two Raspberry Pis so our iOS app could compare sneakers. We placed second at UCSD’s Art of Product Engineering Demo Day. [Watch the demo ↗](https://youtu.be/BXEAEpVvVXY)
+
+</details>
+
+**Tools I reach for** · `Python` `TypeScript` `C++` `SQL` · FastAPI, PostgreSQL, Docker, PyTorch, scikit-learn, TensorFlow Lite Micro
+
+**Off the clock** · Tennis courts, the weight room, and sneaker shops.
