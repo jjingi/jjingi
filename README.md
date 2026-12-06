@@ -1,6 +1,6 @@
 # Jingi Min
 
-![An illustrated 8×8 thermal grid resolving into an occupancy signal.](./assets/thermal-signal.svg)
+![Jingi Min · Software Engineer · Backend systems, automation, and applied ML.](./assets/jingi-min.svg)
 
 I study computer science at UC San Diego and build backend systems and applied ML tools. I like the part where the model meets the real world: deciding when two groceries are actually comparable, or getting a room sensor to work without a camera.
 
