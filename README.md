@@ -12,7 +12,7 @@ I’m a computer science student at **UC San Diego**. I build backend systems an
 
 <img src="./assets/icons/basket.svg" width="40" height="40" alt="">
 
-**[BetterBasket](https://github.com/jjingi/grocery_matching)**
+**[Grocery Matching](https://github.com/jjingi/grocery_matching)**
 
 Two packs can weigh the same and still be different products. I built a grocery matcher that checks pack size before comparing prices across stores.
 
@@ -72,6 +72,25 @@ I built the weekly pipeline that combines water samples, buoy readings, and sate
 
 </details>
 
-**Tools I reach for** · `Python` `TypeScript` `C++` `SQL` · FastAPI, PostgreSQL, Docker, PyTorch, scikit-learn, TensorFlow Lite Micro
+## Tools I reach for
+
+**Languages**
+
+<img src="./assets/stack/python.svg" alt="Python" height="28">
+<img src="./assets/stack/typescript.svg" alt="TypeScript" height="28">
+<img src="./assets/stack/cplusplus.svg" alt="C++" height="28">
+<img src="./assets/stack/sql.svg" alt="SQL" height="28">
+
+**Backend & infrastructure**
+
+<img src="./assets/stack/fastapi.svg" alt="FastAPI" height="28">
+<img src="./assets/stack/postgresql.svg" alt="PostgreSQL" height="28">
+<img src="./assets/stack/docker.svg" alt="Docker" height="28">
+
+**Machine learning**
+
+<img src="./assets/stack/pytorch.svg" alt="PyTorch" height="28">
+<img src="./assets/stack/scikitlearn.svg" alt="scikit-learn" height="28">
+<img src="./assets/stack/tensorflow.svg" alt="TensorFlow Lite Micro" height="28">
 
 **Off the clock** · Tennis courts, the weight room, and sneaker shops.
