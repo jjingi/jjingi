@@ -1,54 +1,35 @@
-# Hi, I’m Jingi Min 👋
+# Jingi Min
 
-I study computer science at **UC San Diego** and build backend systems and applied ML tools. My sneaker hobby made its way into the lab, where my team built a scanner to help spot counterfeits.
+I study computer science at **UC San Diego**. I like building software that can tell you something about the physical world. A favorite example fits on a chip and gets just 64 temperature readings to work with.
 
-[Portfolio](https://jingimin.dev) · [LinkedIn](https://www.linkedin.com/in/jingimin) · [Email me](mailto:j6min@ucsd.edu)
+[Portfolio](https://jingimin.dev) · [LinkedIn](https://www.linkedin.com/in/jingimin) · [Email](mailto:j6min@ucsd.edu)
 
-## Two things I’ve built
+![Anyone home? Frame A is mostly cool with a few slightly warmer pixels. Frame B has a bright cluster just right of center. Both grids use the same 21–29 °C scale.](./assets/anyone-home.svg)
 
-<a href="https://github.com/Portabase/portabase/pull/328"><img src="https://github.com/user-attachments/assets/e42cf057-8f41-46b3-9832-5ff8b7b9b088" width="47%" alt="View my Portabase pull request. The Add Storage Channel screen now includes Azure Blob Storage."></a> <a href="https://youtu.be/BXEAEpVvVXY"><img src="https://raw.githubusercontent.com/tgloyer/Pukka/68968af8ac26611136f3b76e09f9358f6bad1703/hero_scan.png" width="47%" alt="Watch the Pukka demo. A black-and-white sneaker sits inside our illuminated scanner."></a>
-
-### Portabase · When is a backup ready?
-
-I added Azure Blob Storage to Portabase so users can send database backups to Azure from the same screen they use for S3 and Google Drive. Azure can accept a copy request while the bytes are still moving, so my provider waits for the copy to finish before it reports success. [Merged PR #328](https://github.com/Portabase/portabase/pull/328) · [Read the implementation](https://github.com/Portabase/portabase/pull/328/files)
-
-### Pukka · Can you spot a counterfeit sneaker?
-
-Our team built a scanner that compares a sneaker’s photos, weight, and spectral readings. I connected the two Raspberry Pis so our iOS app could use all three signals in one scan. The prototype took **second place** at UCSD’s Art of Product Engineering Demo Day. [Watch the demo](https://youtu.be/BXEAEpVvVXY) · [Explore the scanner code](https://github.com/tgloyer/Pukka/tree/main/pi)
-
-## More projects
-
-<img src="./assets/icons/thermal.svg" width="22" height="22" alt=""> **Thermal Presence**<br>
-Can 64 temperature readings tell you if someone’s in a room? My **6.5 KB** model makes that call on an ESP32 using an 8×8 thermal sensor. [Watch it work](https://www.youtube.com/shorts/rcsbw_iNzZQ) · [Code](https://github.com/jjingi/thermal-presence-detector)
-
-<img src="./assets/icons/basket.svg" width="22" height="22" alt=""> **Grocery Matching**<br>
-A 5-pack and a 10-pack of Little Bites look almost identical in a product catalog. My Walmart–Wegmans matcher checks pack count before declaring an exact match. [See sample matches](https://github.com/jjingi/grocery_matching/blob/main/matches.csv) · [Code](https://github.com/jjingi/grocery_matching)
-
-<img src="./assets/icons/coast.svg" width="22" height="22" alt=""> **California Bloom Predictor**<br>
-Satellites, buoys, and water samples report on different days. I built the pipeline that aligns them by week to estimate harmful algal bloom risk along the California coast. [Explore the map](https://harmful-algal-bloom-predictor.vercel.app/) · [Code](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor)
-
-**TravelAGNTCY**<br>
-If you ask for a flight, the hotel agent can sit that one out. I worked on the agents that route trip requests to the right searches. Our team won the SanD Hacks AGNTCY track. [Watch the demo](https://www.youtube.com/watch?v=T0EkJ9J_IQU&t=86s) · [Hackathon write-up](https://devpost.com/software/travel-agyntc) · [Code](https://github.com/AdityaJadhav17/Travel-Agntcy)
-
-## Beyond these repos
-
-- **HOA Simplified** · I changed our CRM to fetch full emails only when someone opens them. Loading previews first cut estimated Gmail API quota use per profile view by **83%**.
-- **Research at UC San Diego** · I turned interior design magazine content into **4,964 searchable skill cards** for InteriorAgent. I also taught an agent six DaVinci Resolve workflows, including how an editor checks the result.
-- **ACM at UC San Diego** · I mentored seven students building a handwriting-to-LaTeX tool. We found that taller input images helped the model tell similar math symbols apart.
-- **Break Through Tech × WebMD** · I worked on predicting ad spend using only information available before a campaign launches.
+**Which frame would my room sensor mark as occupied?** These are two simulated inputs for the model I run on an ESP32. Each square stands for one pixel of an 8×8 thermal sensor.
 
 <details>
-<summary><strong>Languages and tools I use</strong></summary>
+<summary><strong>Reveal the model’s answer</strong></summary>
 
-**Languages**<br>
-<img src="./assets/stack/python.svg" width="18" height="18" alt="">&nbsp;Python ・ <img src="./assets/stack/typescript.svg" width="18" height="18" alt="">&nbsp;TypeScript ・ <img src="./assets/stack/cplusplus.svg" width="18" height="18" alt="">&nbsp;C++ ・ <img src="./assets/stack/sql.svg" width="18" height="18" alt="">&nbsp;SQL
+**Frame B.** The published model scores A at **0.09** and B at **0.91**. The firmware reports a person present when the score exceeds **0.50**.
 
-**Backend**<br>
-<img src="./assets/stack/fastapi.svg" width="18" height="18" alt="">&nbsp;FastAPI ・ <img src="./assets/stack/postgresql.svg" width="18" height="18" alt="">&nbsp;PostgreSQL ・ <img src="./assets/stack/docker.svg" width="18" height="18" alt="">&nbsp;Docker
+One detail I like is that the firmware measures the largest connected patch of warm pixels. That gives the model a way to distinguish a single hot spot from warmth spread across neighboring pixels.
 
-**Machine learning**<br>
-<img src="./assets/stack/pytorch.svg" width="18" height="18" alt="">&nbsp;PyTorch ・ <img src="./assets/stack/scikitlearn.svg" width="18" height="18" alt="">&nbsp;scikit-learn ・ <img src="./assets/stack/tensorflow.svg" width="18" height="18" alt="">&nbsp;TensorFlow&nbsp;Lite&nbsp;Micro
+[Watch the detector in action](https://www.youtube.com/shorts/rcsbw_iNzZQ) · [Read the firmware](https://github.com/jjingi/thermal-presence-detector/blob/d0af28acfcbb5f5d1d34e55868757729eef91c71/esp32/src/main.cpp#L69-L216)
 
 </details>
 
-Outside of code, you’ll usually find me playing tennis, lifting, or checking out sneakers.
+## Pick a project to explore
+
+| If you want to… | Start here |
+| --- | --- |
+| **Explore a coastline** | I aligned satellite, buoy, and water-sample data by week to estimate harmful algal bloom risk in California. [Open the map](https://harmful-algal-bloom-predictor.vercel.app/) |
+| **Review a merge** | I added Azure Blob Storage to Portabase. The provider polls Azure so a backup job can tell when the copy has finished. [Read PR #328](https://github.com/Portabase/portabase/pull/328) |
+| **Look inside a sneaker scanner** | I connected two Raspberry Pis for Pukka so our team could compare shoes using photos, weight, and spectral readings. [Watch our demo](https://youtu.be/BXEAEpVvVXY) |
+| **Compare two grocery aisles** | My matcher pairs Walmart products with their Wegmans counterparts and checks whether the package sizes agree. [Inspect the matching pipeline](https://github.com/jjingi/grocery_matching#readme) |
+
+## In the lab
+
+At UC San Diego, I turned interior design magazine material into **4,964 searchable skill cards** for InteriorAgent. The research question I like here is how to give an agent enough design knowledge to furnish a room someone would actually use. [Explore InteriorAgent](https://github.com/KunalMGupta/interioragent)
+
+Away from the lab, I’m into tennis, lifting, and sneakers.
