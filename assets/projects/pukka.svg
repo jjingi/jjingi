@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-labelledby="title">
+  <title id="title">An illustrated sneaker passing through a scanner</title>
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#9aaae3"/></pattern>
+    <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><path d="m0 4 4-4" stroke="#b3c3fa" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="480" height="150" fill="#dfE7ff"/>
+  <rect width="480" height="150" fill="url(#grid)"/>
+  <g transform="translate(72 -4)" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="165" cy="124" rx="134" ry="5" fill="#b4c2ea"/>
+    <path d="M42 96q6-18 8-43 0-6 5-5l12 7q15 14 28 10 21-7 36-36l13 4 23 26 30 16q22 10 60 15 23 2 30 11l2 8q-61 16-128 11L49 115z" fill="#f8faff" stroke="#182956" stroke-width="2.6"/>
+    <path d="M49 75q10-3 21 6l28 21-30 7-24-8z" fill="#263f85"/>
+    <path d="m76 79 24-9 33-31 13 19-23 24-28 12z" fill="#c6d4fa" stroke="#526aa6" stroke-width="1.5"/>
+    <path d="m100 92 23 7 40-24 20-1-45 32-27 1z" fill="#3959c8"/>
+    <path d="m158 58 25 13 32 13-29 13-35-19z" fill="url(#mesh)" stroke="#7387bc" stroke-width="1.3"/>
+    <path d="M45 99q52 9 104 12 71 6 138-10l2 8q-6 8-52 12-78 10-154-1l-42-6z" fill="#eef3ff" stroke="#182956" stroke-width="2.5"/>
+    <path d="M44 111q44 9 97 11 84 5 145-11" fill="none" stroke="#4865a9" stroke-width="2"/>
+    <path d="m136 44 12-3m-8 9 13-3m-8 8 14-3m-8 8 14-3" fill="none" stroke="#233965" stroke-width="3.2"/>
+  </g>
+  <g fill="none" stroke="#2c4fca" stroke-width="2"><path d="M78 44V29h18m286 0h18v15M78 108v15h18m286 0h18v-15"/></g>
+  <path d="M259 17v117" stroke="#345bfc" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <path d="m254 17 5 7 5-7z" fill="#345bfc"/>
+</svg>

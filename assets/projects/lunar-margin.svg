@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-labelledby="title">
+  <title id="title">A plotted trajectory curving toward a lunar landing site</title>
+  <defs>
+    <clipPath id="moon"><circle cx="355" cy="169" r="117"/></clipPath>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#7184e2"/></pattern>
+  </defs>
+  <rect width="480" height="150" fill="#111a34"/>
+  <g fill="#aab8ed"><circle cx="30" cy="49" r="1.5"/><circle cx="82" cy="26" r="1"/><circle cx="155" cy="57" r="1"/><circle cx="197" cy="20" r="1.6"/><circle cx="231" cy="65" r="1.3"/><circle cx="373" cy="22" r="1.4"/><circle cx="439" cy="37" r="1.4"/><circle cx="211" cy="122" r="1"/></g>
+  <g clip-path="url(#moon)">
+    <circle cx="355" cy="169" r="117" fill="#5168d4"/>
+    <path d="M231 149Q270 52 387 58q-39-12-86 2l-70 46z" fill="#acb9ff"/>
+    <path d="M268 156q30-62 89-76 58-13 117 12v79z" fill="#344ba8"/>
+    <path d="M287 160q47-55 104-59 37-2 69 12l11 44z" fill="url(#dots)"/>
+    <g fill="none" stroke="#92a2ed" stroke-width="1.5" opacity=".75">
+      <ellipse cx="329" cy="90" rx="19" ry="5" transform="rotate(-19 329 90)"/>
+      <ellipse cx="400" cy="77" rx="10" ry="2.8" transform="rotate(18 400 77)"/>
+      <ellipse cx="300" cy="123" rx="13" ry="5" transform="rotate(-31 300 123)"/>
+      <ellipse cx="380" cy="139" rx="27" ry="11" transform="rotate(12 380 139)"/>
+    </g>
+  </g>
+  <path d="M-7 147C80 93 80 41 171 34c65-5 125 14 159 37" fill="none" stroke="#b9ccff" stroke-width="2"/>
+  <path d="M-5 159C90 103 91 54 174 47c58-6 99 4 147 23" fill="none" stroke="#4b629d" stroke-dasharray="3 7"/>
+  <g fill="#e6edff"><circle cx="94" cy="64" r="3.6"/><circle cx="241" cy="38" r="3"/></g>
+  <circle cx="330" cy="71" r="7.4" fill="none" stroke="#e4ecff" stroke-width="1.5"/><circle cx="330" cy="71" r="3" fill="#e4ecff"/>
+</svg>
