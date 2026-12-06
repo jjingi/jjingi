@@ -59,3 +59,12 @@ I mentored seven students building a handwriting-to-LaTeX tool. In a controlled 
 
 **Portabase · Azure Blob Storage**<br>
 I added Azure as a database backup destination, from the React setup form to the storage provider. The connection test writes and reads a temporary blob so users can check their configuration before the first backup. [Merged PR #328](https://github.com/Portabase/portabase/pull/328) · [Review the changes](https://github.com/Portabase/portabase/pull/328/files)
+
+## Skills
+
+| Area | Tools I use | Where I’ve used them |
+| --- | --- | --- |
+| Web development | TypeScript, React, Cesium | Comparing mission schedules and landing sites in Lunar Margin |
+| Backend & cloud | Python, FastAPI, SQL, PostgreSQL, Docker, Azure Blob Storage | Serving thermal readings over WebSockets and adding an Azure backup destination to Portabase |
+| Applied ML & data | pandas, scikit-learn, TF-IDF | Finding comparable products across two grocery catalogs |
+| Embedded systems | C++, TensorFlow Lite Micro, ESP32, MQTT | Running occupancy detection on a microcontroller and streaming its predictions |
