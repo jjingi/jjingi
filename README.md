@@ -1,30 +1,32 @@
 # Jingi Min 👋
 
-I’m a CS student at **UC San Diego**. I build backend systems and machine learning tools, sometimes for property managers, sometimes to settle a question in the grocery aisle.
+I’m a computer science student at **UC San Diego**. I build backend systems and applied ML tools. Some of my favorite projects started in a grocery aisle or with a pair of sneakers.
 
 [Portfolio](https://jingimin.dev) · [LinkedIn](https://www.linkedin.com/in/jingimin) · [Email](mailto:j6min@ucsd.edu)
 
-## Selected projects
+[Projects](#projects) · [Experience](#experience) · [Tech stack](#tech-stack)
 
-### <img src="./assets/icons/basket.svg" width="24" height="24" alt=""> Grocery Matching
+## Projects
 
-A single bottle and a six-pack can have the same total volume. I built a matcher for Walmart and Wegmans that checks brand, size, and pack count before comparing prices.<br>
-[Browse the code](https://github.com/jjingi/grocery_matching)
+<img src="./assets/icons/basket.svg" width="22" height="22" alt=""> **Grocery Matching** · [Code](https://github.com/jjingi/grocery_matching) · [Sample output](https://github.com/jjingi/grocery_matching/blob/main/matches.csv)<br>
+I built a matcher that compares groceries across Walmart and Wegmans. Similar names aren’t enough:
 
-### <img src="./assets/icons/backup.svg" width="24" height="24" alt=""> Portabase
+> **Little Bites, 10 packs** vs. **Little Bites, 5 packs** → different pack counts, **not an exact match**.
 
-I added Azure Blob Storage to an open-source backup tool. Azure can accept a copy before it finishes, so my integration checks the result before telling the user their backup is ready.<br>
-[Read the merged PR](https://github.com/Portabase/portabase/pull/328)
+<img src="./assets/icons/thermal.svg" width="22" height="22" alt=""> **Thermal Presence** · [Watch demo](https://www.youtube.com/shorts/rcsbw_iNzZQ) · [Code](https://github.com/jjingi/thermal-presence-detector)<br>
+An 8×8 thermal sensor tells whether a room is occupied without filming anyone. I trained a model small enough to run on the ESP32 itself: **6.5 KB**.
 
-### <img src="./assets/icons/thermal.svg" width="24" height="24" alt=""> Thermal Presence
+<img src="./assets/icons/coast.svg" width="22" height="22" alt=""> **California Bloom Predictor** · [Open live map](https://harmful-algal-bloom-predictor.vercel.app/) · [Code](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor)<br>
+I built the weekly pipeline that brings water samples, satellite temperatures, and buoy readings together to estimate harmful algal bloom risk along the California coast.
 
-A **6.5 KB** model on an ESP32 detects room occupancy from an 8×8 grid of temperatures. No camera needed.<br>
-[Watch the demo](https://www.youtube.com/shorts/rcsbw_iNzZQ) · [Code](https://github.com/jjingi/thermal-presence-detector)
+<img src="./assets/icons/backup.svg" width="22" height="22" alt=""> **Portabase** · [Merged PR #328](https://github.com/Portabase/portabase/pull/328)<br>
+I added Azure Blob Storage to an open-source backup tool. Azure can accept a copy request before it finishes, so the integration waits for confirmation before marking a backup ready.
 
-### <img src="./assets/icons/coast.svg" width="24" height="24" alt=""> California Bloom Predictor
+**Pukka** · [Watch demo](https://youtu.be/BXEAEpVvVXY) · [Code](https://github.com/tgloyer/Pukka)<br>
+For our sneaker-authentication prototype, I connected two Raspberry Pis so an iOS app could compare shoes by image, weight, and spectral readings. Our team took second at UCSD’s Art of Product Engineering Demo Day.
 
-I built the weekly pipeline that brings together water samples, satellite temperatures, and buoy readings to estimate harmful algal bloom risk along the coast.<br>
-[Explore the live map](https://harmful-algal-bloom-predictor.vercel.app/) · [Code](https://github.com/katiemoc/Harmful-Algal-Bloom-Predictor)
+**TravelAGNTCY** · [Watch demo](https://www.youtube.com/watch?v=T0EkJ9J_IQU&t=86s) · [Code](https://github.com/AdityaJadhav17/Travel-Agntcy)<br>
+I worked on the agents that coordinate flight, hotel, and activity searches. Our team won the [SanD Hacks AGNTCY track](https://devpost.com/software/travel-agyntc).
 
 ## Experience
 
@@ -43,10 +45,5 @@ I built the weekly pipeline that brings together water samples, satellite temper
 
 **Machine learning**<br>
 <img src="./assets/stack/pytorch.svg" width="18" height="18" alt="">&nbsp;PyTorch ・ <img src="./assets/stack/scikitlearn.svg" width="18" height="18" alt="">&nbsp;scikit-learn ・ <img src="./assets/stack/tensorflow.svg" width="18" height="18" alt="">&nbsp;TensorFlow&nbsp;Lite&nbsp;Micro
-
-## A couple of team favorites
-
-- **[Pukka](https://github.com/tgloyer/Pukka)** started with my interest in sneakers. I connected two Raspberry Pis so our prototype could compare shoes by image, weight, and spectral readings. Second place at UCSD’s Art of Product Engineering Demo Day. [Watch the demo](https://youtu.be/BXEAEpVvVXY)
-- **[TravelAGNTCY](https://github.com/AdityaJadhav17/Travel-Agntcy)** won the [SanD Hacks AGNTCY track](https://devpost.com/software/travel-agyntc). I worked on the agents that coordinate flight, hotel, and activity searches. [Watch the demo](https://www.youtube.com/watch?v=T0EkJ9J_IQU&t=86s)
 
 Away from the keyboard: tennis, lifting, and sneakers.
